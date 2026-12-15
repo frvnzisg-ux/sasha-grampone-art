@@ -1,0 +1,19 @@
+{
+  "episode": "01",
+  "hookText": "walnut cabinets?",
+  "answerText": "here's your stone.",
+  "cabinetName": "walnut",
+  "cabinetSwatch": "assets/ep01/walnut.png",
+  "hardware": "brass",
+  "stoneName": "Blue Roma",
+  "stoneType": "quartzite",
+  "stoneImage": "assets/ep01/blue-roma.png",
+  "kitchenRender": "assets/ep01/kitchen-walnut-blueroma.png",
+  "kitchenSketch": "assets/ep01/kitchen-sketch.png",
+  "kitchenFillMask": "assets/ep01/kitchen-fill-mask.png",
+  "lineTiming": "assets/ep01/timing-lines.png",
+  "fillTiming": "assets/ep01/timing-fill.png",
+  "tagline": "show me your cabinet, I'll find the stone.",
+  "music": "assets/audio/bed.wav",
+  "output": "grampone_stone_match_01"
+}

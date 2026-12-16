@@ -1,0 +1,9 @@
+{
+  "episode": "02",
+  "scene": "assets/ep02/scene.jpg",
+  "hookText": "walnut cabinets?",
+  "answerText": "we know just the stone.",
+  "tagline": ["send us your cabinets,", "we'll find the stone."],
+  "music": "assets/audio/bed-12s.wav",
+  "output": "grampone_stone_match_02"
+}
